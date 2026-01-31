@@ -1,0 +1,4 @@
+﻿  Tarea1.cpp
+C:\Users\Jose Francisco\Documents\Personal\Maestria\Materias\Trimestre 4\Cloud\proyectosOMP\Tarea1\Tarea1.cpp(20,18): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Jose Francisco\Documents\Personal\Maestria\Materias\Trimestre 4\Cloud\proyectosOMP\Tarea1\Tarea1.cpp(21,24): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  Tarea1.vcxproj -> C:\Users\Jose Francisco\Documents\Personal\Maestria\Materias\Trimestre 4\Cloud\proyectosOMP\Tarea1\x64\Debug\Tarea1.exe
